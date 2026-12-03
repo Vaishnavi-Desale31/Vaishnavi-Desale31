@@ -6,12 +6,11 @@
 Passionate about building backend applications using **Java, Spring Boot, REST APIs, and SQL.**
 
 - 🔭 **I'm currently working on:** Improving my Java Backend Development skills and enhancing my project, StyleSync.
-- 🌱 **I'm currently learning:** Advanced Spring Boot, Spring Security, and Spring AI.
+- 🌱 **I'm currently learning:** Advanced Spring Boot, Spring Security.
 - 👯 **I'm looking to collaborate on:** Java, Spring Boot, and Backend Development projects.
 - 🤔 **I'm looking for help with:** Backend best practices, System Design, and Cloud Technologies.
 - 💬 **Ask me about:** Core Java, OOP, Spring Boot, REST APIs, SQL, JWT Authentication, and PostgreSQL.
 - 📫 **How to reach me:** [Email](mailto:vaishnavidesale7861@gmail.com)
-- 😄 **Pronouns:** She/Her
 - ⚡ **Fun fact:** I love learning new technologies and turning ideas into real-world applications! 🚀
 
 ---
