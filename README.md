@@ -16,22 +16,24 @@ Passionate about building backend applications using **Java, Spring Boot, REST A
 
 ---
 
-### 🛠️ Languages and Tools
-
-- **Languages:** Java, SQL
-- **Backend:** Spring Boot, Spring MVC, Spring Security, Hibernate, Spring Data JPA
-- **Database:** PostgreSQL, MySQL
-- **Tools:** Git, GitHub, Maven, Docker, Postman, IntelliJ IDEA
-- **Testing:** JUnit 5, Mockito
-
----
-
-### 📌 Featured Project
-
-**[StyleSync](https://github.com/Vaishnavi-Desale31/StyleSync)**
-
-A fashion e-commerce application built using Spring Boot, Spring Security, JWT Authentication, and PostgreSQL.
-
+## 🛠️ Tech Stack
+ 
+| Area | Tools |
+|---|---|
+| **Languages** | Java, SQL |
+| **Frameworks** | Spring Boot, Spring MVC, Spring Security, Spring Data JPA, Hibernate, JDBC |
+| **Backend** | REST APIs, JSON, JWT Authentication, Role-Based Authorization, Razorpay Integration |
+| **Databases** | PostgreSQL, MySQL |
+| **Testing** | JUnit 5, Mockito, Integration Testing, Postman |
+| **Tools & Deployment** | Git, GitHub, Maven, Docker, Render, IntelliJ IDEA, Eclipse, VS Code |
+ 
+## 🚀 Featured Projects:
+ 
+| Project | What it does | Tools | Link |
+|---|---|---|---|
+| 👗 **StyleSync: Fashion E-commerce App** | Full-stack store with JWT login (USER/ADMIN roles), product search, sorting and pagination, cart and checkout with Cash on Delivery or Razorpay, order tracking, and 175 automated tests | Java 21, Spring Boot, Spring Security, JWT, PostgreSQL, JUnit 5, Mockito, Razorpay, Docker, Render | [GitHub](https://github.com/Vaishnavi-Desale31/REPO-NAME-1) · [Live Demo](https://YOUR-RENDER-LINK) |
+| 🤟 **GestureVoiceAI: Hand Gesture to Speech** | Final-year team project that recognises 42 hand gestures through a webcam and speaks them as sentences | Python, OpenCV, MediaPipe, TensorFlow, Keras, pyttsx3 | [GitHub](https://github.com/Vaishnavi-Desale31/REPO-NAME-2) |
+ 
 ---
 
 ### 🌐 Connect With Me
